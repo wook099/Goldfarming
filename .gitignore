@@ -4,3 +4,5 @@ node_modules/
 studio/*.mp4
 studio/*.png
 __pycache__/
+studio/list.txt
+studio/package-lock.json
