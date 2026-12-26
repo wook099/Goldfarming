@@ -26,3 +26,5 @@ Chrome, ffmpeg, Python(playwright, numpy) 필요. 글꼴은 Jua, JetBrains Mono.
 8. 합격, 명찰이 "신입"으로
 
 형식: 공감 상황 → 원인 → 해결 → 다음 편 예고, 25초 안팎. 상황을 웃음거리로 삼고 취준생을 놀리지 않는다.
+
+별다궁(아기 물범 다궁이)은 [byeoldagung/](byeoldagung/) 폴더에 따로 있다.
