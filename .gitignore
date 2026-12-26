@@ -1,0 +1,6 @@
+node_modules/
+*.wav
+*.jpg
+studio/*.mp4
+studio/*.png
+__pycache__/
