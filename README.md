@@ -11,7 +11,7 @@
 1. `python3 snd2.py` : 소리
 2. `python3 film2.py test 0:1.0` : 장면 번호:초 확인용 이미지
 3. `python3 film2.py go 0 1 2 3 4 5 6` : 장면별 영상 (`p0.mp4` ...)
-4. ffmpeg concat으로 합치고 소리 넣기. 맨 앞 3프레임은 커버
+4. `./build.sh 이름`은 위 과정과 합치기를 한 번에 한다. 맨 앞 3프레임은 커버
 
 Chrome, ffmpeg, Python(playwright, numpy) 필요. 글꼴은 Jua, JetBrains Mono.
 
