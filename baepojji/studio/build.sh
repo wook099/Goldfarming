@@ -2,6 +2,7 @@
 # 사용법: ./build.sh 이름  ->  이름.mp4, 이름-cover.png
 set -euo pipefail
 N=$1; cd "$(dirname "$0")"
+python3 -c "import sherpa_onnx" 2>/dev/null || pip install --break-system-packages -q sherpa-onnx
 python3 snd2.py
 python3 film2.py avatar; mv jobseeker-ep1-cover.png "$N-cover.png"
 C=$(grep -oP 'S\.push\(\K.*(?=\);)' scene2.js | tail -1 | grep -o '\[s' | wc -l)

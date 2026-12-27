@@ -28,22 +28,22 @@ function tryit(t,no,text,ty,del,say,face,h0,h1,D){room(t,1);const n=t<del?Math.c
  const sad=t>del-.45;ham(540,1590,.9,{...JS,t,face:sad?face:'happy',sweat:sad&&face!='dead',jit:Math.sin(t*60)*3,ear:sad?10:0,arms:sad?[[-215,-430],[215,-430]]:[[-190,-170+Math.sin(t*34)*22],[190,-170-Math.sin(t*34)*22]]});
  card(420,340,[text.slice(0,n)],84,1,L(h0,h1,k),{eyes:h1>400&&gone&&k>.5});
  if(t>del-.45)bubble([say],560,1000,pop(pr(t,del-.45,.18)),74)}
-function sB(t){tryit(t,'1','저는 어릴 때부터',.75,1.55,'너무 뻔해...','dead',92,130)}
-function sC(t){tryit(t,'27','귀사의 무궁한 발전을',.6,1.3,'이건 축사잖아!','panic',130,210)}
-function sD(t){tryit(t,'84','월급이 필요해서요',.6,1.4,'너무 솔직해!!','shock',210,900)}
+function sB(t){tryit(t,'1','저는 어릴 때부터',1.0,1.85,'너무 뻔해...','dead',92,130)}
+function sC(t){tryit(t,'27','귀사의 무궁한 발전을',1.2,2.05,'이건 축사잖아!','panic',130,210)}
+function sD(t){tryit(t,'84','월급이 필요해서요',1.05,1.9,'너무 솔직해!!','shock',210,900)}
 function sE(t){bg('#23264d','#3b2f6e');const q=g.createRadialGradient(300,950,60,300,950,760);q.addColorStop(0,'rgba(110,170,255,.55)');q.addColorStop(1,'rgba(110,170,255,0)');g.fillStyle=q;g.fillRect(0,0,W,H);
- const a=t<1.75,sh=(t%.8)>.62;at(290,1530,1,Math.sin(t*3)*.02,()=>cur(-75,-900,900,{eyes:1,shut:sh}));
- ham(735,1590,.92,{...JS,t,face:t<2.3?'shock':'ok',jit:-6,ear:-8,arms:[[-120,-150],[120,-150]]});
- if(a)bubble(['저기... 나도 3시간째','깜빡이는 중이거든?'],540,545,pop(pr(t,.12,.25)),88,-190);else bubble(['제발 한 글자만','써주라...'],540,545,pop(pr(t,1.75,.22)),96,-190)}
+ const a=t<3.0,sh=(t%.8)>.62;at(290,1530,1,Math.sin(t*3)*.02,()=>cur(-75,-900,900,{eyes:1,shut:sh}));
+ ham(735,1590,.92,{...JS,t,face:t<3.6?'shock':'ok',jit:-6,ear:-8,arms:[[-120,-150],[120,-150]]});
+ if(a)bubble(['저기... 나도 3시간째','깜빡이는 중이거든?'],540,545,pop(pr(t,.12,.25)),88,-190);else bubble(['제발 한 글자만','써주라...'],540,545,pop(pr(t,3.0,.22)),96,-190)}
 const SENT=['불편한 걸 보면 ','직접 고치고 싶었습니다.'];
-function sF(t){room(t);const n=Math.ceil(pr(t,.2,1.1)*(SENT[0].length+SENT[1].length)),a=SENT[0].slice(0,n),b=SENT[1].slice(0,Math.max(0,n-SENT[0].length)),done=t>1.45;
- if(done)for(let i=0;i<34;i++){const x=(i*197)%1080+Math.sin(t*3+i)*30,y=((i*311)%1300)-900+(t-1.45)*900;at(x,y,1,t*5+i,()=>{g.fillStyle=['#ff5d6c','#3f8cff','#ffe14d','#2bd07c','#fff'][i%5];g.fillRect(-13,-8,26,16)})}
+function sF(t){room(t);const n=Math.ceil(pr(t,.2,2.5)*(SENT[0].length+SENT[1].length)),a=SENT[0].slice(0,n),b=SENT[1].slice(0,Math.max(0,n-SENT[0].length)),done=t>3.0;
+ if(done)for(let i=0;i<34;i++){const x=(i*197)%1080+Math.sin(t*3+i)*30,y=((i*311)%1300)-900+(t-3.0)*900;at(x,y,1,t*5+i,()=>{g.fillStyle=['#ff5d6c','#3f8cff','#ffe14d','#2bd07c','#fff'][i%5];g.fillRect(-13,-8,26,16)})}
  ham(540,1590-(done?Math.abs(Math.sin(t*7))*26:0),.95,{...JS,t,face:'happy',arms:done?[[-250,-400+Math.sin(t*14)*20],[250,-400-Math.sin(t*14)*20]]:[[-190,-170+Math.sin(t*34)*22],[190,-170-Math.sin(t*34)*22]]});
  card(585,385,n>SENT[0].length?[a,b]:[a],76,1,92);
  if(!done)tx('한 글자... 한 글자...',540,390,96,'#fff',{o:INK,w:26});
- else{at(540,265,pop(pr(t,1.45,.25)),0,()=>tx('잘 쓰려 말고',0,0,118,'#fff',{o:INK,w:30}));at(540,430,pop(pr(t,1.65,.25)),-.02,()=>{rr(-420,-88,840,176,44,'#ffe14d',INK,14);tx('한 문장부터!',0,6,136,INK)})}}
+ else{at(540,265,pop(pr(t,3.0,.25)),0,()=>tx('잘 쓰려 말고',0,0,118,'#fff',{o:INK,w:30}));at(540,430,pop(pr(t,3.7,.25)),-.02,()=>{rr(-420,-88,840,176,44,'#ffe14d',INK,14);tx('한 문장부터!',0,6,136,INK)})}}
 function cover2(){g.setTransform(1,0,0,1,0,0);g.save();bg('#4a4fb0','#2b2a55');g.fillStyle='rgba(255,255,255,.08)';for(let i=0;i<28;i+=2){g.beginPath();g.moveTo(540,1200);g.arc(540,1200,1700,i*.2244,(i+1)*.2244);g.fill()}
  rr(355,295,370,74,37,INK);tx('취준 공감',540,334,42,'#ffe14d');tx('자소서 지원 동기',540,480,130,'#fff',{o:INK,w:34});
  at(540,670,1,-.025,()=>{rr(-470,-105,940,210,44,'#ffe14d',INK,14);tx('3시간째 0글자',0,6,146,'#e0213a')});
  cur(130,840,720,{eyes:1});ham(640,1600,1.12,{...JS,t:.3,face:'dead',ear:12,arms:[[-120,-150],[120,-150]]});g.restore()}
-S.length=0;S.push([sA,2.4],[sB,2.4],[sC,2.1],[sD,2.5],[sE,3.4],[sF,3.8]);
+S.length=0;S.push([sA,2.8],[sB,2.6],[sC,2.8],[sD,3.0],[sE,4.6],[sF,5.0]);
