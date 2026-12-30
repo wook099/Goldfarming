@@ -7,6 +7,7 @@ export EP=$1; cd "$(dirname "$0")"; [ -d node_modules ] || npm install --silent
 npx esbuild "episodes/$EP/scene.js" --bundle --outfile=ep.bundle.js --log-level=error
 if [ "${2:-}" = look ]; then shift 2; python3 film3.py test "$@"; exit; fi
 [ "$(cat .last 2>/dev/null)" = "$EP" ] || rm -f q*.mp4; echo "$EP" > .last
+python3 -c "import sherpa_onnx" 2>/dev/null || pip install --break-system-packages -q sherpa-onnx
 python3 "episodes/$EP/sound.py"; python3 film3.py cover
 C=$(python3 film3.py count | tail -1)
 python3 film3.py go $(seq 0 2 $((C-1))) & A=$!; python3 film3.py go $(seq 1 2 $((C-1))); wait $A

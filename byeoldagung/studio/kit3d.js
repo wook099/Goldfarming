@@ -19,3 +19,5 @@ const V=(...a)=>new T.Vector3(...a);
 export function tagLine(p,txt,x,y,k,z=54,col='#ffd23c'){if(k<=0)return;const v=p.clone().project(cam),X=(v.x+1)*540,Y=(1-v.y)*960,e=eo(cl(k*1.6));g.strokeStyle='#0b2524';g.lineCap='round';for(const[w,q]of[[15,'#0b2524'],[7,col]]){g.strokeStyle=q;g.lineWidth=w;g.beginPath();g.moveTo(X,Y);g.lineTo(L(X,x,e),L(Y,y,e));g.stroke()}
  el(X,Y,17,17);g.fillStyle='#0b2524';g.fill();el(X,Y,11,11);g.fillStyle=col;g.fill();const b=pop(cl((k-.45)/.55));if(b>0)at(x,y,b,0,()=>{g.font=`${z}px "Do Hyeon"`;const w=g.measureText(txt).width+56;rr(-w/2,-z*.8,w,z*1.6,18,'#0b2524',col,6);tx(txt,0,3,z,'#fff',{f:'Do Hyeon'})})}
 export function sub(s,t,a,b,o={}){if(t<a||t>=b)return;at(540,o.y||400,pop(cl((t-a)/.16)*.6+.4),0,()=>tx(s,0,0,o.z||120,'#fff',{o:'#0b2524',w:34,max:980}))}
+// 영어 자막: 한글 제목 바로 아래 작게. 제목이 두 줄이면 y를 670~690으로 내린다. 두 줄은 \n
+export function en(s,t,a,b,y=512){if(t<a||t>=b)return;const l=s.split('\n'),z=56;g.font=`${z}px "Do Hyeon"`;const k=Math.min(1,960/Math.max(...l.map(q=>g.measureText(q).width))),h=z*k;l.forEach((q,i)=>tx(q,540,y+(i-(l.length-1)/2)*h*1.15,h,'#e9fbf6',{f:'Do Hyeon',o:'#0b2524',w:14,max:960}))}
