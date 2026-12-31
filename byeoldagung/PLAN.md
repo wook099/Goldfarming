@@ -65,7 +65,11 @@
 - 배포찌 채널에는 영어 자막을 넣지 않는다.
 
 ## 본문
-공유를 부르는 첫 줄 → 질문 → ❌ 착각 / ✅ 이유 → 댓글 질문 → 영어 한 줄 요약("🌏 "로 시작) → 참고 자료 이름 → "🔊 AI 음성을 사용했어요" → 해시태그 5개 이하(#별다궁 포함)
+공유를 부르는 첫 줄 → 영어 질문과 답 두 줄("🌏 "로 시작) → 질문 → ❌ 착각 / ✅ 이유 → 댓글 질문(한국어, 영어 한 줄씩) → 참고 자료 이름 → "🔊 AI 음성을 사용했어요 (AI voice)" → 해시태그 5개
+
+- 영어는 외국인이 "더 보기"를 누르기 전에 보이도록 본문 둘째 줄부터 쓴다. 검색할 만한 단어(airplane window, stress 등)를 자연스럽게 넣는다.
+- 해시태그는 정확히 5개: 한국어 2개(#별다궁 + 그날 주제) + 영어 3개(그날 주제 2개 + #sciencefacts, #didyouknow, #curiosity 중 하나를 돌아가며). 그날 내용과 상관없는 인기 태그(#viral, #fyp 등)는 쓰지 않는다.
+- 예: #별다궁 #비행기창문 #airplanewindow #aviationfacts #sciencefacts
 
 ## 만들기
 1. `studio/episodes/benchmark/`를 본보기로 `studio/episodes/<편>/scene.js`와 `sound.py`를 새로 쓴다. 장면 길이(D)의 합과 소리 길이(T)를 맞춘다. scene.js는 `DUR`, `frame3`, `cover3`을 window에 내놓는다.
